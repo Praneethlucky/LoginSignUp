@@ -7,3 +7,8 @@
 3. OTP - Id, L.ID, OTP, Generate timestamp, Expiration Date Timestamp, Device Name.
 4. Tokens - Id, L.ID, Device, Token, CreatedAt, ExpiresAt, IsRevoked
 5. Logs - LogId, UserId, Description, CreatedDate
+
+
+``bash
+python -m uvicorn main:app --reload
+``
